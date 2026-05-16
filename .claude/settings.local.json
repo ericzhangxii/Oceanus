@@ -4,7 +4,15 @@
       "Bash(pip install *)",
       "Bash(python -c \"from src.agent import EmotionalAgent; print\\('imports OK'\\)\")",
       "Bash(python3 -c \"from src.agent import EmotionalAgent; print\\('imports OK'\\)\")",
-      "Bash(python3 main.py)"
+      "Bash(python3 main.py)",
+      "Bash(git rm *)",
+      "Bash(git filter-branch *)",
+      "Bash(git add *)",
+      "Bash(FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch --force --index-filter 'git rm --cached --ignore-unmatch .env' --prune-empty -- --all)",
+      "Bash(git restore *)",
+      "Bash(git reset *)",
+      "Bash(git stash *)",
+      "Bash(git branch *)"
     ]
   }
 }
